@@ -1,6 +1,8 @@
-# React + Vite + Material UI
+# Rajesh Jyothi — Data Engineering Portfolio
 
-A lightweight starter project using React, TypeScript, Vite, and Material UI.
+A responsive portfolio highlighting Rajesh Jyothi's data engineering experience,
+selected projects, technical skills, and education. Built with React, TypeScript,
+Vite, and Material UI.
 
 ## Getting started
 
@@ -18,8 +20,8 @@ npm run dev
 - `npm run preview` serves the production build locally.
 - `npm run lint` runs Oxlint.
 
-The starter UI is in `src/App.tsx`. The Material UI theme and global styles are
-configured in `src/main.tsx` and `src/index.css`.
+Portfolio content is in `src/App.tsx`. The Material UI theme and global styles
+are configured in `src/main.tsx` and `src/index.css`.
 
 ## Deploying to GitHub Pages
 

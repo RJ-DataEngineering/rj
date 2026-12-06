@@ -6,15 +6,15 @@ import App from './App.tsx'
 
 const theme = createTheme({
   palette: {
-    primary: { main: '#5b5bd6' },
-    background: { default: '#f7f8fc' },
+    mode: 'dark',
+    primary: { main: '#b7e4c7' },
+    background: { default: '#0a191a', paper: '#0f2021' },
+    text: { primary: '#e9f0e9', secondary: '#9aadaa' },
   },
-  shape: { borderRadius: 16 },
+  shape: { borderRadius: 4 },
   typography: {
     fontFamily:
-      'Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
-    h2: { fontWeight: 700, letterSpacing: '-0.04em' },
-    h6: { fontWeight: 700 },
+      'Inter, "Segoe UI", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif',
   },
 })
 
